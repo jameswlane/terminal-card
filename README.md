@@ -31,3 +31,7 @@ pnpm lint     # biome check
 ---
 
 The idea for this card was from [bitandbang](https://x.com/bitandbang) who's source you can see [here](https://github.com/bnb/bitandbang).
+
+## AI usage
+
+See [AI_USAGE.md](AI_USAGE.md).
